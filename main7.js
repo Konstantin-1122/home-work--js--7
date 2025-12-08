@@ -1,158 +1,202 @@
-//1.1  push:
-let todoListPushArr = [];
-todoListPushArr.push('Bob');
-todoListPushArr.push(23);
-todoListPushArr.push('joi');
-todoListPushArr.push('45');
+/*for (var i = 0; i < 5; i++) {
 
-console.log(todoListPushArr);
-
-//1.2 push:
-let userArr = [3, 2, 'gap'];
-
-function pushArr(userArr, element){
-      userArr.push(element);
-       return userArr;
-}
- console.log(pushArr([3, 2, 'gap', 5]));
-
-//pop:
-
-let popArray = ["Bob", "yava", 23,"метод:pop"];
-popArray.pop();
-console.log(popArray);
-
-function funPop(popArray, element){
-    popArray.pop();
-   return popArray;
-}
-console.log(funPop(popArray));
-
-//unshift:
-let uHift = ["rai", 34, '2'];
-uHift.unshift(25);
-
-console.log(uHift);
-
-function hiftArr(uHift, element){
-    uHift.unshift(element);
-    return uHift;
+    console.log(i);
 
 }
-console.log(hiftArr(uHift, 4));*/
+console.log('==!==');
+for (let i = 0; i < 5; i++){
+    console.log(i);
+}*/
+//1.2
 
-//shift:
- let globalMas = [12, 'javaScript', 'user', 2000, ];
- console.log(globalMas);
- //globalMas.shift();
- //console.log(globalMas);
- 
- function funShift(globalMas){
-    globalMas.shift();
-    return globalMas;
- }
-console.log(funShift(globalMas));
 
-//isArray
-console.log(Array.isArray('String')) 
-console.log(Array.isArray('Number'))
-console.log(Array.isArray([123]))
-//fill:
+/*var message = 'test';
 
-let fillArey = new Array(12);//.fill(22)
-fillArey.fill('java-script');
-console.log(fillArey);
+function example() {
 
-function fun_fill(fillArey){
-    fillArey.fill('&', 5, 8);
-    fillArey.fill('!', 1, 4);
-    fillArey.fill('0', 10, 12)
-    return fillArey;
+    if (true) {
+
+        var message = 'Hello, world!';
+
+        console.log(message);
+
+    }
+
+    console.log(message); 
+
 }
-console.log(fun_fill(fillArey));
+example();
+console.log(message);
 
-//splice:
-
-let spliceArey = new Array(20).splice(0, 15);
-//spliceArey.splice(1, 9);
-//spliceArey.splice(4, 6)
-console.log(spliceArey);
-
-function funSplice(spliceArey){
-    spliceArey.splice(3, 7);
-    return spliceArey;
+//console.log(example(message));
+let mes_sage = 'test'
+function example() {
+    if (true) {
+ let mes_sage = 'hello, world';
+        console.log(mes_sage);
+    }
+    console.log(mes_sage);
 }
-console.log(funSplice(spliceArey));
+example();
 
-
-//reverse:
-let reverseArr = ['java-script', 23, 'Bobi', '17'];
- //reverseArr.reverse();
-console.log(reverseArr);
-
-function reverseFunc(reverseArr){
-     reverseArr.unshift('amazon');
-    reverseArr.reverse();
-    return reverseArr;
+let meSsage = 'test'
+function example() {
+    if (true) {
+ let meSsage = 'hello, world';
+        console.log(meSsage);
+    }
+    console.log(meSsage);
 }
-console.log(reverseFunc(reverseArr));*/
-
-//concat:
-let firstArr = [12, 3, 5,7];
-let secondArr = [10, 4, 6, 8];
- //firstArr = firstArr.concat(secondArr);
- //console.log(firstArr);
+example();
 
 
- function contCant(fillArey, secondArr){
-    fillArey = fillArey.concat(secondArr);
-    return fillArey;
- }
- console.log(contCant(firstArr, secondArr));
+const message = 'test'
 
- //includes:
+function example(){
+    if(true){
+        const message = 'hello, world'
+    console.log(message);
+    }
+        console.log(message);
+}
+example();
 
- let firstIncluden = [12, 'java', 'Bob'];
- //console.log(firstIncluden.includes(22));
- //console.log(firstIncluden.includes('20'));
- //console.log(firstIncluden.includes('java'));
+let user = {
+    name: "иван",
+    surname: "smit",
+}
 
 
- function includesIncludes(firstIncluden, element){
-    firstIncluden.includes(element);
-    return firstIncluden.includes(element);
- }
- console.log(includesIncludes(firstIncluden, 'java'));
- console.log(includesIncludes(firstIncluden, '23'));
- console.log(includesIncludes(firstIncluden, 12));
+delete user.name;
+console.log(user);
 
- //filter:
+function isEmpty(schedule){
+    for(let key in schedule){
+        return false;
+    }
+    return true;
+}
 
- let  avterArr = [1, 3, 4, 10, 6, 8];
- let filterArr = avterArr.filter(avterArr => avterArr % 2 === 0);
- console.log(filterArr);
+
+
+
+
+console.log('---Завдання 2---')
+//2
+const person = {
+
+    name: 'John',
+
+    age: 25,
+
+    occupation: 'Developer'
+}
+
+for( let key in person){
+    console.log(person[key]);
+}
 
  
-function fill_Arey(avterArr, element){
-    avterArr 
 
-    
+console.log('---Завдання 3---');
+//3
+
+
+//Використовуючи for of  та for in  виведіть занчення з об'єктів які знаходяться в масиві
+const students = [
+
+    { name: 'Alice', age: 20, grade: 'A' },
+
+    { name: 'Bob', age: 22, grade: 'B' },
+
+    { name: 'Charlie', age: 21, grade: 'C' }
+
+];
+console.log(students);
+
+
+console.log('---for of---');
+
+for(let value of students){
+    console.log(`name: ${value.name}, age: ${value.age}, grade: ${value.grade}`);
+};
+
+
+
+console.log('---for in---');
+
+
+for(let key in students){
+    console.log(students[key]);
+
 }
 
-//map
-let numberArr = [2, 4, 6];
-console.log(numberArr);
-let mapArr = numberArr.map(numberArr => numberArr *= numberArr);
-console.log(mapArr);
 
+Завдання 1.
 
-function stping_map(numberMap, transform){
-    return numberMap.map(transform);
+Перепишіть цей код використовуючи let const~
+
+// Замість var
+
+for (var i = 0; i < 5; i++) {
+
+    console.log(i);
+
 }
-console.log(stping_map);
 
-let numberMap = [1,4,6];
+// Замість var
 
-let stping_map = numberMap.map(numberMap, num => num.toString());
+var message = 'test';
 
-//я не понимаю как с функциями решить "map" "filter"`
+function example() {
+
+    if (true) {
+
+        var message = 'Hello, world!';
+
+        console.log(message);
+
+    }
+
+    console.log(message); // Виведе 'Hello, world!'
+
+}
+
+Завдання 2.
+
+Використовуючи for in  виведіть значення з об'єктку в console.log
+
+const person = {
+
+    name: 'John',
+
+    age: 25,
+
+    occupation: 'Developer'
+
+};
+
+Завдання 3.
+
+Використовуючи for of  та for in  виведіть занчення з об'єктів які знаходяться в масиві
+const students = [
+
+    { name: 'Alice', age: 20, grade: 'A' },
+
+    { name: 'Bob', age: 22, grade: 'B' },
+
+    { name: 'Charlie', age: 21, grade: 'C' }
+
+];
+
+ */
+
+
+
+// Замість var
+
+for (let i = 0; i < 5; i++) {
+
+    console.log(i);
+
+}
